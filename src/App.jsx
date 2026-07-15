@@ -108,7 +108,7 @@ export default function App() {
             <p className="text-slate-600 mb-6 font-medium">Navigate the interface flawlessly: From rough PDF sketches to production-grade 2D AutoCAD execution.</p>
             <div className="aspect-video w-full bg-slate-900 rounded-xl overflow-hidden shadow-inner border border-slate-200 mt-auto relative">
               <iframe 
-                src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0" 
+                src="https://youtube.com/embed/rXPNAbCY-Ug" 
                 title="2D AutoCAD Floor Plan Strategy" 
                 className="w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
@@ -124,7 +124,7 @@ export default function App() {
             <p className="text-slate-600 mb-6 font-medium">Advanced Detail Design: Transition from basic geometry into highly refined, commercial-ready 3D Revit models.</p>
             <div className="aspect-video w-full bg-slate-900 rounded-xl overflow-hidden shadow-inner border border-slate-200 mt-auto relative">
               <iframe 
-                src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0" 
+                src="https://youtube.com/embed/xRIrcQ1DvTg" 
                 title="3D Revit Concept Modeling" 
                 className="w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
